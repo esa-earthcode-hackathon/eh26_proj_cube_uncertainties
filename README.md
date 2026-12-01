@@ -1,15 +1,6 @@
-# EarthCODE Hackathon Project Template
+# EarthCODE Hackathon Project Cube Uncertainties
 
-Template for starting ESA EarthCODE Hackathon project repositories. 
-
-This repo is an example of how teams can structure their project repositories and format their project README.md file, but feel free to adapt as suits your needs.
-
-## Using this template
-
-1. Click on the <img height="35" alt="Use This Template" src="https://github.com/user-attachments/assets/ad4780eb-91f7-40f7-9ed8-8146972bad97" /> button in the top right of this page and choose "Create a New Repository".
-2. On the next page, choose `esa-earthcode-hackathon` in the "Owner" dropdown menu.
-3. Give the repository a name using the pattern `eh26_proj_[project-name]` (e.g., `eh26_proj_beautiful-ocean-data-cube`).
-4. Keep visibility as Public, and click "Create repository"
+We have a brainstorming document here: https://drive.google.com/drive/folders/18RO2R7gtTg8_sCnIXDEJFjNGcVvL5lp3?usp=drive_link
 
 ## Folder Structure
 
@@ -32,10 +23,10 @@ You can start with a simple structure and as you progress you can refine it to c
 
 | Name                | Role                |
 |---------------------|---------------------|
-| Participant 1       |  |
-| Participant 2       |  |
-| Participant 3       |  |
-
+| Tabea Rettelbach    |  |
+| Charly Zimmer       |  |
+| Nicoló Caron        |  |
+| Htet Yamin Ko Ko    |
 
 
 ## Planning
