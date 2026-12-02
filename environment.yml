@@ -1,0 +1,44 @@
+# Local environment for the cube-uncertainty notebooks.
+# Mirrors ESA-EarthCODE/ocean_hackathon's environment.yml (earthcode_cubes),
+# plus aiohttp (HTTP access to Zarr stores) and xcube-resampling.
+# Create with:  conda env create -f environment.yml
+name: earthcode_cubes
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.13,<3.14
+  - ipykernel>=6,<8
+  - jupyterlab>=4.6,<5
+  - jupytext>=1,<2
+  - numpy>=1.26,<3
+  - pandas>=2,<4
+  - xarray>=2025,<2027
+  - dask>=2025,<2027
+  - distributed>=2025,<2027
+  - geopandas>=1,<2
+  - rasterio>=1.4,<2
+  - rio-cogeo>=7,<8
+  - rioxarray>=0.19,<1
+  - pyproj>=3,<4
+  - shapely>=2,<3
+  - matplotlib-base>=3,<4
+  - cartopy>=0.25,<1
+  - scipy>=1,<2
+  - pyarrow>=18,<24
+  - netcdf4>=1,<2
+  - h5netcdf>=1.8,<2
+  - zarr>=3,<4
+  - fsspec>=2025,<2027
+  - s3fs>=2025,<2027
+  - aiohttp
+  - requests>=2,<3
+  - pystac>=1,<2
+  - pystac-client>=0.9.1,<0.10
+  - ipywidgets>=8,<9
+  - hvplot>=0.12.2,<0.13
+  - geoviews>=1.15.1,<2
+  - xcube-resampling
+  - pip
+  - pip:
+      - geozarr-toolkit>=0.1.2,<0.2
+      - xstac>=1.2,<2
